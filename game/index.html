@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Run — Gertie's Great Escape</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px 10px;
+    background: radial-gradient(1200px 700px at 50% 18%, #ffe9bd 0%, #f7c873 55%, #e89b4e 100%);
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #4a2c10;
+  }
+  h1 {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 0.06em;
+    text-shadow: 0 2px 0 rgba(255, 255, 255, 0.45);
+  }
+  #frame {
+    padding: 10px;
+    border-radius: 18px;
+    background: linear-gradient(180deg, #8a5a2e, #6d4520);
+    box-shadow: 0 18px 44px rgba(74, 44, 16, 0.45), inset 0 2px 0 rgba(255, 235, 190, 0.5);
+  }
+  canvas {
+    display: block;
+    width: min(96vw, 960px);
+    height: auto;
+    border-radius: 10px;
+    background: #bfe6ef;
+    outline: none;
+  }
+  p.hint {
+    margin: 0;
+    font-size: 14.5px;
+    text-align: center;
+    opacity: 0.85;
+  }
+  kbd {
+    background: #fff6e0;
+    border: 1px solid #b98d4f;
+    border-bottom-width: 3px;
+    border-radius: 5px;
+    padding: 0 6px;
+    font-family: inherit;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+  <h1>GOBBLE RUN &middot; GERTIE'S GREAT ESCAPE</h1>
+  <div id="frame">
+    <canvas id="game" width="960" height="540" tabindex="0" aria-label="Gobble Run game canvas"></canvas>
+  </div>
+  <p class="hint">
+    <kbd>Space</kbd> jump &middot; press again mid-air to flutter &middot; <kbd>&darr;</kbd> duck &middot;
+    <kbd>P</kbd> pause &middot; <kbd>M</kbd> sound &middot; mouse click works too.
+    Dodge the oven, duck the knives, grab corn, and reach Freedom Woods!
+  </p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
